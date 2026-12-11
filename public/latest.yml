@@ -1,8 +1,8 @@
-version: 3.0.28
+version: 3.0.29
 files:
   - url: https://edgeone.gh-proxy.org/https://github.com/hhzxxx/efarm-fkh/releases/download/gjf2/Easy-Farm-Setup-Latest.exe
-    sha512: QMTIfLLl/qk/t6MikYoJ5bBTrI3tMDqEafosDmhaAG2W1BkS8uj0YBzuam/oG7Lq+fQdpz9fmwjFErI/Jx7wDA==
-    size: 108522396
+    sha512: fgsdrvvTP4icwcRDZHXBXW9rwHGcwTn4CMnLYacFrRbFXbfXjo2AyqLryACK73FOLhZ2o3dC3htCcyK7EiT43A==
+    size: 106021258
 path: Easy-Farm-Setup-Latest.exe
-sha512: QMTIfLLl/qk/t6MikYoJ5bBTrI3tMDqEafosDmhaAG2W1BkS8uj0YBzuam/oG7Lq+fQdpz9fmwjFErI/Jx7wDA==
-releaseDate: '2026-11-19T15:44:01.915Z'
+sha512: fgsdrvvTP4icwcRDZHXBXW9rwHGcwTn4CMnLYacFrRbFXbfXjo2AyqLryACK73FOLhZ2o3dC3htCcyK7EiT43A==
+releaseDate: '2026-12-11T19:05:28.946Z'
